@@ -1,0 +1,13 @@
+
+  Obs  memid  gender        dob
+    1  M0001  F       15MAR1985
+    2  M0002  M       02JUL1990
+    3  M0003  F       21NOV1978
+    4  M0004  M       09JAN2001
+    5  M0005  F       30AUG1965
+
+  Obs  memid   rev  hcfapos  suppdata  claimstatus  billtype  diag_i_1  record_id  date_disch      visit_type
+    1  M0001  0120  11       N         1            111       Z380              1   15JUN2019  INPATIENT STAY
+    2  M0002  0120  11       N         1            111       F320              2   22JUL2019  INPATIENT STAY
+
+

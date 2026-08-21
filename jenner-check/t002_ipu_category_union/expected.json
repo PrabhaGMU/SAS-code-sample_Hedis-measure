@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T05:45:41Z",
+  "_captured_run_id": "r_839224c6bfba4f0e8105b696e8411764",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table lib.result created.",
+    "NOTE: Read 6 rows from lib.result.",
+    "NOTE: Wrote lib.result_sorted (6 rows, 8 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

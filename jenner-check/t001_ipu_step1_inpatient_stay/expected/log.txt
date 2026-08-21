@@ -1,0 +1,44 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library LIB assigned path=/tmp/work/r_6bebe0233d924f12a6724727c8d8bf59/work/2acf734c-f906-4170-8381-4c901575a4ee.
+NOTE: DATA lib.member_gm
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote lib.member_gm (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lib.visit
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote lib.visit (7 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lib.my_vsd
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote lib.my_vsd (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table lib.memage created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table lib.Step11 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=lib.memage
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables
+NOTE: PROC PRINT data=lib.Step11
+
+NOTE: PROC PRINT completed: 2 observations printed, 10 variables
+

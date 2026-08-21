@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ipu_category_union",
+  "source_file": "MeasureCode.sas",
+  "source_blob_sha": "c21194bcd03e0c2e64c8005fc50d0c93da940fd3",
+  "source_commit": "0f3ffebbdb13c47284ba63fd818373691a0a412b",
+  "notes": "Adapted from 'Creat final result table' (lines 311-352), the HEDIS IPU measure's final rollup that the README describes as 'Total inpatient (the sum of Maternity, Surgery and Medicine)'. The four-way UNION -- select list, column order, and the IPUT/IPUMAT/IPUS/IPUM category aliases -- is the author's own, unchanged in substance; the only repair is 'Memld' -> 'Memid' (an l/I character-confusion typo present throughout the original file). FINAL_IPUT_1/Maternity/Surgery/Medicine are mock data shaped to the columns this query reads, standing in for the intermediate tables the full pipeline upstream of this step would produce. A PROC SORT was added purely for a deterministic listing (PROC SQL UNION does not guarantee row order); the result table itself matches the author's query with no ORDER BY added."
+}

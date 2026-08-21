@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ipu_step1_inpatient_stay",
+  "source_file": "MeasureCode.sas",
+  "source_blob_sha": "c21194bcd03e0c2e64c8005fc50d0c93da940fd3",
+  "source_commit": "0f3ffebbdb13c47284ba63fd818373691a0a412b",
+  "notes": "Adapted from the Age block (lines 61-65) and Step 1-1 'Inpatient Stay Visits' join (lines 144-155), the HEDIS IPU measure's Step 1 discharge-identification logic described in the repo README. The original could not run as-is: the file carries systematic copy/paste corruption (curly quotes, dropped underscores, l/1/I character confusion, one missing '=' operator). Repaired only the corruption (notably '&iib.' -> '&lib.', a typo for the libref); every table/column name, join condition, and WHERE filter is the author's own, unchanged in substance. member_gm/visit/my_vsd are mock data shaped to the columns the original query reads, sized to exercise both the include and exclude paths of the WHERE clause (hcfapos='81' excluded, suppdata='Y' excluded, claimstatus<>'1' excluded, wrong year excluded)."
+}

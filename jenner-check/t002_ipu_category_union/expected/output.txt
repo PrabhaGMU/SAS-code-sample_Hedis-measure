@@ -1,0 +1,10 @@
+
+  Obs  memid    Meas  payer  proc  los  MM  age  gender
+    1  M0001  IPUMAT  MCD       1    3   0   41  F
+    2  M0001  IPUT    MCD       1    3   0   41  F
+    3  M0002  IPUS    MCR       1    1   0   36  M
+    4  M0002  IPUT    MCR       1    1   0   36  M
+    5  M0003  IPUM    MD        1    5   0   48  F
+    6  M0003  IPUT    MD        1    5   0   48  F
+
+
